@@ -1,0 +1,3 @@
+#!/bin/bash
+DIR="/home/kkphoenix/md_reader"
+$DIR/.venv/bin/python $DIR/md_reader.py "$@"
